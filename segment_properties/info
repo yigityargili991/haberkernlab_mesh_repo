@@ -66,7 +66,16 @@
       "62",
       "63",
       "64",
-      "65"
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74"
     ],
     "properties": [
       {
@@ -137,7 +146,16 @@
           "fan_shaped_body_column_6",
           "fan_shaped_body_column_7",
           "fan_shaped_body_column_8",
-          "fan_shaped_body_column_9"
+          "fan_shaped_body_column_9",
+          "ellipsoid_body_tile_1",
+          "ellipsoid_body_tile_2",
+          "ellipsoid_body_tile_3",
+          "ellipsoid_body_tile_4",
+          "ellipsoid_body_tile_5",
+          "ellipsoid_body_tile_6",
+          "ellipsoid_body_tile_7",
+          "ellipsoid_body_tile_8",
+          "ellipsoid_body_tile_9"
         ]
       }
     ]
