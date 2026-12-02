@@ -76,5 +76,16 @@
   "crantpy_analysis/mesh_creation/lal_meshes_v2.py run 20261127_174204 (synapses_v3_clean, materialization 560)": {
     "1": 55,
     "2": 56
+  },
+  "crantpy_analysis/mesh_creation/fb_column_meshes.py run 20261202_125013 (synapses_v3_clean, materialization 563)": {
+    "1": 57,
+    "2": 58,
+    "3": 59,
+    "4": 60,
+    "5": 61,
+    "6": 62,
+    "7": 63,
+    "8": 64,
+    "9": 65
   }
 }

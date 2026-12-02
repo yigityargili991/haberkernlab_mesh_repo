@@ -57,7 +57,16 @@
       "53",
       "54",
       "55",
-      "56"
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65"
     ],
     "properties": [
       {
@@ -119,7 +128,16 @@
           "NOm2_r",
           "NOs_r",
           "lateral_accessory_lobe_left",
-          "lateral_accessory_lobe_right"
+          "lateral_accessory_lobe_right",
+          "fan_shaped_body_column_1",
+          "fan_shaped_body_column_2",
+          "fan_shaped_body_column_3",
+          "fan_shaped_body_column_4",
+          "fan_shaped_body_column_5",
+          "fan_shaped_body_column_6",
+          "fan_shaped_body_column_7",
+          "fan_shaped_body_column_8",
+          "fan_shaped_body_column_9"
         ]
       }
     ]
